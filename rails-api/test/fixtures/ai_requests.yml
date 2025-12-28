@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  conversation: one
+  request_payload: 
+  response_payload: MyString
+  jsonb: MyString
+  status: MyString
+  latency_ms: MyString
+  integer: MyString
+
+two:
+  conversation: two
+  request_payload: 
+  response_payload: MyString
+  jsonb: MyString
+  status: MyString
+  latency_ms: MyString
+  integer: MyString
